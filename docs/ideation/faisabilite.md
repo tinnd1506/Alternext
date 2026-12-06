@@ -46,6 +46,6 @@ Marché prouvé : les copilotes de recherche génèrent des revenus récurrents 
 ## 5. Preuves de faisabilité déjà disponibles
 
 - ✔ Site vitrine déployé sur GitHub Pages avec **prototype interactif** (Trouver, Postuler, Suivre, Préparer)
-- ✔ Pitch de 5 slides ([présentation](presentation.md)) ; affiche et teaser : à déposer dans `docs/affiche/` et sur la plateforme innovation
+- ✔ Pitch de 5 slides ([présentation](presentation.md)) ; affiche (✅ déposée) et teaser (✅ déposé sur innovation)
 - ✔ Benchmark sourcé, framing, protocole de terrain
 - ➜ Prochaine étape : accès API La bonne alternance, 20 entretiens Mom Test, premier prototype de scoring

@@ -4,18 +4,18 @@ Projet ESP Idéation · Epitech Paris · T7 · MSC 1. Site vitrine (GitHub Pages
 
 ## Où est quoi (checklist ESP)
 
-| Attendu | Fichier |
-|---|---|
-| Site vitrine (GitHub Pages) | `index.html` (+ `assets/`) |
-| Le 50 mots | [`docs/ideation/50-mots.md`](docs/ideation/50-mots.md) |
-| Analyse de l'existant et des concurrents | [`docs/ideation/analyse-existant-concurrents.md`](docs/ideation/analyse-existant-concurrents.md) |
-| Présentation | [`docs/ideation/presentation.md`](docs/ideation/presentation.md), `assets/deck/*.pdf` et `*.pptx` |
-| Affiche (GitHub) | à déposer dans [`docs/affiche/`](docs/affiche/README.md) |
-| Framing dossier (à rendre sur innovation) | [`docs/ideation/framing.md`](docs/ideation/framing.md) |
-| Teaser ≈ 2 min (à rendre sur innovation) | optionnel sur le site : `assets/video/teaser.mp4` |
-| Charge de travail 7 membres / 2 ans | [`docs/ideation/charge-de-travail.md`](docs/ideation/charge-de-travail.md) |
-| Faisabilité | [`docs/ideation/faisabilite.md`](docs/ideation/faisabilite.md) |
-| Protocole terrain (Mom Test) | [`docs/ideation/terrain.md`](docs/ideation/terrain.md) |
+|| Attendu | Fichier |
+||---|---|
+|| Site vitrine (GitHub Pages) | `index.html` (+ `assets/`) |
+|| Le 50 mots | [`docs/ideation/50-mots.md`](docs/ideation/50-mots.md) |
+|| Analyse de l'existant et des concurrents | [`docs/ideation/analyse-existant-concurrents.md`](docs/ideation/analyse-existant-concurrents.md) |
+|| Présentation | [`docs/ideation/presentation.md`](docs/ideation/presentation.md), `assets/deck/*.pdf` et `*.pptx` |
+|| Affiche (GitHub) | [`docs/affiche/affiche.pdf`](docs/affiche/affiche.pdf) + [`assets/img/affiche.webp`](assets/img/affiche.webp) |
+|| Framing dossier (à rendre sur innovation) | [`docs/ideation/framing.md`](docs/ideation/framing.md) |
+|| Teaser ≈ 2 min (à rendre sur innovation) | ✅ déposé sur innovation + intégré au site (`assets/video/teaser.mp4`) |
+|| Charge de travail 7 membres / 2 ans | [`docs/ideation/charge-de-travail.md`](docs/ideation/charge-de-travail.md) |
+|| Faisabilité | [`docs/ideation/faisabilite.md`](docs/ideation/faisabilite.md) |
+|| Protocole terrain (Mom Test) | [`docs/ideation/terrain.md`](docs/ideation/terrain.md) |
 
 ## Déployer en 3 minutes
 
@@ -30,10 +30,10 @@ git push -u origin main
 Puis sur GitHub : **Settings → Pages → Deploy from a branch → `main` / `(root)`**.
 Site : `https://TON-USER-GITHUB.github.io/Alternext/`
 
-## Ajouter affiche et teaser
+## Affiche et teaser
 
-- Affiche : `docs/affiche/affiche.pdf` + `assets/img/affiche.webp` (s'affiche dans la section « Rendus »).
-- Teaser : `assets/video/teaser.mp4` (lecteur automatique dans le site ; sinon un encart explicatif s'affiche).
+- ✅ Teaser : déposé sur innovation.epitech.eu et intégré au site (`assets/video/teaser.mp4`)
+- ✅ Affiche : déposée dans `docs/affiche/affiche.pdf` + `assets/img/affiche.webp`
 
 ## SEO inclus
 
