@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tinnd1506.github.io/Alternext/sitemap.xml

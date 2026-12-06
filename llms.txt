@@ -1,0 +1,9 @@
+# ALTERNEXT
+> Le copilote IA qui décroche ton alternance. Projet d'idéation Epitech Paris (ESP 2026).
+
+ALTERNEXT aide les étudiants en alternance en quatre étapes : Trouver (radar d'offres, y compris cachées), Postuler (CV et lettre sur mesure), Suivre (pipeline, rappels), Préparer (questions probables, entretiens passés, alumni).
+
+- [Site vitrine](https://tinnd1506.github.io/Alternext/)
+- [Framing](https://github.com/tinnd1506/Alternext/blob/main/docs/ideation/framing.md)
+- [50 mots](https://github.com/tinnd1506/Alternext/blob/main/docs/ideation/50-mots.md)
+- [Analyse de l'existant et des concurrents](https://github.com/tinnd1506/Alternext/blob/main/docs/ideation/analyse-existant-concurrents.md)

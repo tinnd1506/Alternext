@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ALTERNEXT — Le copilote IA qui décroche ton alternance</title>
+<meta name="description" content="ALTERNEXT, le copilote IA des étudiants en alternance : trouver les offres (même cachées), postuler avec CV et lettre sur mesure, suivre ses candidatures, préparer l'entretien. Projet Epitech Paris.">
+<meta name="keywords" content="alternance, trouver une alternance, copilote IA, candidature alternance, CV alternance, lettre de motivation alternance, offres cachées, préparer entretien alternance, Epitech Paris">
+<meta name="author" content="Équipe ALTERNEXT — Epitech Paris">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#064E3B">
+<link rel="canonical" href="https://tinnd1506.github.io/Alternext/">
+<link rel="alternate" hreflang="fr" href="https://tinnd1506.github.io/Alternext/">
+<link rel="alternate" hreflang="x-default" href="https://tinnd1506.github.io/Alternext/">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ALTERNEXT">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="ALTERNEXT — Le copilote IA qui décroche ton alternance">
+<meta property="og:description" content="Trouver, Postuler, Suivre, Préparer : les quatre étapes de ta recherche d'alternance, prises en charge par un copilote IA.">
+<meta property="og:url" content="https://tinnd1506.github.io/Alternext/">
+<meta property="og:image" content="https://tinnd1506.github.io/Alternext/assets/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ALTERNEXT, la mascotte diplômée et le slogan : le copilote IA qui décroche ton alternance">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ALTERNEXT — Le copilote IA qui décroche ton alternance">
+<meta name="twitter:description" content="Un copilote IA pour les quatre étapes de la recherche d'alternance. Projet Epitech Paris.">
+<meta name="twitter:image" content="https://tinnd1506.github.io/Alternext/assets/img/og-image.png">
+
+<link rel="preload" as="image" href="assets/img/hero-alternext.webp" type="image/webp" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {"@type":"WebSite","@id":"https://tinnd1506.github.io/Alternext/#website","url":"https://tinnd1506.github.io/Alternext/","name":"ALTERNEXT","inLanguage":"fr-FR","description":"Le copilote IA qui décroche ton alternance."},
+    {"@type":"Organization","@id":"https://tinnd1506.github.io/Alternext/#org","name":"ALTERNEXT","url":"https://tinnd1506.github.io/Alternext/","logo":"https://tinnd1506.github.io/Alternext/assets/img/mascotte.png","parentOrganization":{"@type":"EducationalOrganization","name":"Epitech Paris"}},
+    {"@type":"SoftwareApplication","name":"ALTERNEXT","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Copilote IA pour trouver, postuler, suivre et préparer une alternance en France. Projet en phase d'idéation.","audience":{"@type":"Audience","audienceType":"Étudiants en recherche d'alternance"},"featureList":["Radar d'offres d'alternance, y compris cachées","CV et lettre de motivation adaptés à chaque offre","Pipeline de candidatures avec rappels","Préparation d'entretien : questions probables et retours d'anciens"]},
+    {"@type":"WebPage","@id":"https://tinnd1506.github.io/Alternext/#webpage","url":"https://tinnd1506.github.io/Alternext/","name":"ALTERNEXT — Le copilote IA qui décroche ton alternance","isPartOf":{"@id":"https://tinnd1506.github.io/Alternext/#website"},"about":{"@id":"https://tinnd1506.github.io/Alternext/#org"},"primaryImageOfPage":"https://tinnd1506.github.io/Alternext/assets/img/og-image.png","inLanguage":"fr-FR"},
+    {"@type":"FAQPage","mainEntity":[
+      {"@type":"Question","name":"Qu'est-ce qu'ALTERNEXT ?","acceptedAnswer":{"@type":"Answer","text":"ALTERNEXT est un copilote IA pour les étudiants en recherche d'alternance. Il couvre quatre étapes : Trouver les offres, Postuler avec un CV et une lettre sur mesure, Suivre les candidatures et Préparer l'entretien."}},
+      {"@type":"Question","name":"ALTERNEXT remplace-t-il La bonne alternance ou les job boards ?","acceptedAnswer":{"@type":"Answer","text":"Non. ALTERNEXT s'appuie sur les sources officielles, comme l'API La bonne alternance, et ajoute ce qui manque autour : un fil unique, des candidatures sur mesure, un suivi avec rappels et une préparation d'entretien communautaire."}},
+      {"@type":"Question","name":"Qui paie ALTERNEXT ?","acceptedAnswer":{"@type":"Answer","text":"L'étudiant s'abonne mensuellement. À partir du semestre 2, les écoles et CFA financent une licence liée au taux de placement, et les entreprises reçoivent des candidats pré-qualifiés."}},
+      {"@type":"Question","name":"Mes données et mon CV sont-ils protégés ?","acceptedAnswer":{"@type":"Answer","text":"Le produit est conçu pour le RGPD : consentement explicite, minimisation, hébergement dans l'Union européenne, et aucun CV partagé avec une école ou une entreprise sans l'accord de l'étudiant."}},
+      {"@type":"Question","name":"Que se passe-t-il si le terrain contredit l'idée ?","acceptedAnswer":{"@type":"Answer","text":"L'équipe pivote. Chaque hypothèse est testée par des entretiens datés et tracés, et si le projet n'est pas retenu, l'équipe rejoint le Mercato pour s'investir dans un autre projet."}},
+      {"@type":"Question","name":"Quand ALTERNEXT sera-t-il disponible ?","acceptedAnswer":{"@type":"Answer","text":"ALTERNEXT est en phase d'idéation à Epitech Paris. Le MVP est visé au premier semestre du projet, pour une première promo pilote, dès septembre 2027."}}
+    ]}
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<header class="site-header" id="top">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="ALTERNEXT, accueil">ALTERNEXT<i></i></a>
+    <nav aria-label="Navigation principale">
+      <ul id="menu">
+        <li><a href="#probleme">Problème</a></li>
+        <li><a href="#solution">Solution</a></li>
+        <li><a href="#demo">Démo</a></li>
+        <li><a href="#cible">Cible</a></li>
+        <li><a href="#concurrence">Concurrence</a></li>
+        <li><a href="#modele">Modèle &amp; équipe</a></li>
+        <li><a href="#faisabilite">Faisabilité</a></li>
+        <li><a href="#rendus">Rendus ESP</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary btn-sm btn-cta" href="#rejoindre">Rejoindre l'équipe</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Projet de fin d'études · Epitech Paris</span>
+      <h1 id="h1">ALTERNEXT<span class="cursor" aria-hidden="true">_</span></h1>
+      <p class="lead"><strong>Le copilote IA qui décroche ton alternance.</strong> Un seul outil pour trouver les offres, postuler sur mesure, suivre chaque candidature et préparer l'entretien.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#demo">Essayer la démo</a>
+        <a class="btn btn-ghost" href="#rendus">Voir les rendus ESP</a>
+      </div>
+      <ul class="pills" aria-label="Contexte">
+        <li><img src="assets/icons/alternance.png" alt="" width="30" height="30">Alternance · Développeur·se IA</li>
+        <li><img src="assets/icons/paris.png" alt="" width="30" height="30">Paris · dès septembre 2027</li>
+      </ul>
+    </div>
+    <div class="hero-art">
+      <picture>
+        <source srcset="assets/img/hero-alternext.webp" type="image/webp">
+        <img src="assets/img/hero-alternext.png" width="1520" height="1360" alt="La mascotte ALTERNEXT, un robot diplômé, avance sur un parcours en quatre étapes : Trouver, Postuler, Suivre, Préparer, devant les immeubles de Paris." fetchpriority="high">
+      </picture>
+      <div class="float f1"><img src="assets/icons/cv.png" alt="" width="34" height="34"><div><b>CV adapté à l'offre</b><small>Prêt à envoyer</small></div></div>
+      <div class="float f2"><small>Compatibilité avec ton profil</small><b>94 %</b><div class="meter" role="img" aria-label="94 pour cent"><i></i></div></div>
+      <div class="float f3"><img src="assets/icons/calendrier.png" alt="" width="34" height="34"><div><b>Entretien jeudi, 14 h</b><small>Rappel automatique</small></div></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="stats reveal" id="chiffres">
+      <div class="stat"><b data-count="4.4" data-prefix="−" data-suffix=" %" data-dec="1">−4,4 %</b><span>de contrats d'alternance démarrés en 2025</span><small>Ministère du Travail, via <a href="https://www.letudiant.fr/etudes/alternance/alternance-les-etudiants-sans-reseau-professionnel-ont-l-impression-d-avoir-ete-exclus-du-marche.html" rel="noopener">L'Étudiant</a></small></div>
+      <div class="stat"><b data-count="41" data-suffix=" %">41 %</b><span>des recrutements passent par des offres non publiées</span><small>Randstad SmartData (2020), via L'Étudiant</small></div>
+      <div class="stat"><b data-count="1.5" data-suffix=" M" data-dec="1">1,5 M</b><span>de candidatures spontanées envoyées via La bonne alternance en 2026</span><small><a href="https://labonnealternance.apprentissage.beta.gouv.fr/a-propos" rel="noopener">La bonne alternance</a></small></div>
+      <div class="stat"><b>200+</b><span>candidatures avant d'arrêter son tableur : un témoignage d'étudiante</span><small><a href="https://www.letudiant.fr/etudes/alternance/alternance-les-etudiants-sans-reseau-professionnel-ont-l-impression-d-avoir-ete-exclus-du-marche.html" rel="noopener">L'Étudiant</a></small></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEME -->
+<section id="probleme" aria-labelledby="h-prob">
+  <div class="wrap">
+    <span class="eyebrow">Le problème</span>
+    <h2 id="h-prob" class="reveal">Chercher une alternance, c'est un second job.</h2>
+    <p class="lead reveal">Des offres éparpillées, des relances oubliées, des opportunités invisibles. Les étudiants sans réseau sont les premiers touchés.</p>
+    <div class="two reveal" style="margin-top:32px">
+      <div class="card peach">
+        <span class="tag terra">Aujourd'hui</span>
+        <ul class="rows">
+          <li><img src="assets/icons/recherche.png" alt="" width="52" height="52" loading="lazy"><div><b>Des offres partout</b><span>Job boards, réseaux, tableurs : tu vérifies tout, un par un.</span></div></li>
+          <li><img src="assets/icons/checklist.png" alt="" width="52" height="52" loading="lazy"><div><b>Aucun suivi clair</b><span>Des dizaines de candidatures, des relances oubliées.</span></div></li>
+          <li><img src="assets/icons/offres-cachees.png" alt="" width="52" height="52" loading="lazy"><div><b>Des offres cachées</b><span>Les meilleures ne sont jamais publiées.</span></div></li>
+        </ul>
+      </div>
+      <div class="card mint">
+        <span class="tag em">Avec ALTERNEXT</span>
+        <ul class="rows">
+          <li><img src="assets/icons/radar.png" alt="" width="52" height="52" loading="lazy"><div><b>1 · Trouver</b><span>Un seul fil d'offres, même les cachées.</span></div></li>
+          <li><img src="assets/icons/cv.png" alt="" width="52" height="52" loading="lazy"><div><b>2 · Postuler</b><span>CV, lettre et réponses sur mesure.</span></div></li>
+          <li><img src="assets/icons/calendrier.png" alt="" width="52" height="52" loading="lazy"><div><b>3 · Suivre</b><span>Un pipeline, des rappels, zéro oubli.</span></div></li>
+          <li><img src="assets/icons/communaute.png" alt="" width="52" height="52" loading="lazy"><div><b>4 · Préparer</b><span>Questions probables et retours d'anciens.</span></div></li>
+        </ul>
+      </div>
+    </div>
+    <div class="banner reveal">
+      <img src="assets/img/mascotte.webp" alt="" width="64" height="61" loading="lazy">
+      <div><b>Toute la promo Epitech Paris cherche une alternance.</b><span>Notre terrain est à portée de main. Le terrain nous contredit ? On pivote.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section id="solution" aria-labelledby="h-sol" style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow">La solution</span>
+    <h2 id="h-sol" class="reveal">Un copilote, quatre gestes.</h2>
+    <p class="lead reveal">ALTERNEXT prend le relais à chaque étape, avec l'étudiant comme seul utilisateur au quotidien.</p>
+    <div class="steps">
+      <article class="step reveal"><span class="n">1</span><img src="assets/icons/radar.png" alt="" width="64" height="64" loading="lazy"><h3>Trouver</h3><p>Radar d'offres : flux en direct, offres cachées, match et alertes uniquement sur les bons profils.</p></article>
+      <article class="step reveal"><span class="n">2</span><img src="assets/icons/cv.png" alt="" width="64" height="64" loading="lazy"><h3>Postuler</h3><p>Studio IA : CV sur mesure, lettre de motivation et réponses aux e-mails en quelques clics.</p></article>
+      <article class="step reveal"><span class="n">3</span><img src="assets/icons/calendrier.png" alt="" width="64" height="64" loading="lazy"><h3>Suivre</h3><p>Pipeline d'offres, synchro de la boîte mail, rappels automatiques : plus aucune relance oubliée.</p></article>
+      <article class="step reveal"><span class="n">4</span><img src="assets/icons/communaute.png" alt="" width="64" height="64" loading="lazy"><h3>Préparer</h3><p>La communauté partage questions probables et entretiens passés ; connexion avec des alumni.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- DEMO -->
+<section id="demo" class="demo-sec" aria-labelledby="h-demo">
+  <div class="wrap">
+    <span class="eyebrow light">Prototype interactif</span>
+    <h2 id="h-demo">Essaie les <em>quatre étapes</em>, maintenant.</h2>
+    <p class="lead">Preuve de faisabilité : cette démo tourne dans ton navigateur, avec des données fictives. Ajoute une offre au pipeline, génère une candidature, déplace-la, révise les questions.</p>
+
+    <div class="app" id="app">
+      <div class="app-bar"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><span>app.alternext · démo · données fictives</span></div>
+      <div class="tabs" role="tablist" aria-label="Les quatre étapes">
+        <button role="tab" id="t-trouver" aria-controls="p-trouver" aria-selected="true"><img src="assets/icons/radar.png" alt="" width="26" height="26">Trouver</button>
+        <button role="tab" id="t-postuler" aria-controls="p-postuler" aria-selected="false" tabindex="-1"><img src="assets/icons/cv.png" alt="" width="26" height="26">Postuler</button>
+        <button role="tab" id="t-suivre" aria-controls="p-suivre" aria-selected="false" tabindex="-1"><img src="assets/icons/calendrier.png" alt="" width="26" height="26">Suivre</button>
+        <button role="tab" id="t-preparer" aria-controls="p-preparer" aria-selected="false" tabindex="-1"><img src="assets/icons/communaute.png" alt="" width="26" height="26">Préparer</button>
+      </div>
+
+      <div class="panel" id="p-trouver" role="tabpanel" aria-labelledby="t-trouver">
+        <h3>Radar d'offres</h3>
+        <p class="sub">Notées selon ta filière, ta zone, ton calendrier et tes compétences. Seuls les bons matchs déclenchent une alerte.</p>
+        <div class="chips" role="group" aria-label="Filtres">
+          <button class="chip" data-f="all" aria-pressed="true">Toutes</button>
+          <button class="chip" data-f="good" aria-pressed="false">Match ≥ 85 %</button>
+          <button class="chip" data-f="hidden" aria-pressed="false">Offres cachées</button>
+        </div>
+        <ul class="offers" id="offers"></ul>
+      </div>
+
+      <div class="panel" id="p-postuler" role="tabpanel" aria-labelledby="t-postuler" hidden>
+        <h3>Studio IA</h3>
+        <p class="sub">Choisis une offre : le CV et la lettre s'adaptent à ses mots-clés.</p>
+        <div class="row">
+          <label class="muted" for="sel-offer">Offre</label><select id="sel-offer"></select>
+          <label class="muted" for="sel-tone">Ton</label>
+          <select id="sel-tone"><option value="direct">Direct</option><option value="chaleureux">Chaleureux</option><option value="technique">Technique</option></select>
+          <button class="btn btn-primary btn-sm" id="gen">Générer</button>
+        </div>
+        <div class="doc-grid">
+          <div class="doc" aria-live="polite"><h4>CV adapté</h4><div id="cv-out"></div></div>
+          <div class="doc" aria-live="polite"><h4>Lettre de motivation</h4><div class="letter" id="letter-out"></div></div>
+        </div>
+        <p style="margin-top:14px"><button class="btn btn-amber btn-sm" id="to-pipe">Ajouter au pipeline</button></p>
+      </div>
+
+      <div class="panel" id="p-suivre" role="tabpanel" aria-labelledby="t-suivre" hidden>
+        <h3>Pipeline de candidatures</h3>
+        <p class="sub">Clique sur une carte pour la faire avancer. Chaque changement programme un rappel.</p>
+        <div class="kanban" id="kanban"></div>
+        <div class="reminders" id="reminders" aria-live="polite"></div>
+      </div>
+
+      <div class="panel" id="p-preparer" role="tabpanel" aria-labelledby="t-preparer" hidden>
+        <h3>Préparer l'entretien</h3>
+        <p class="sub">Questions probables et retours d'entretiens passés, partagés par la communauté. Clique pour révéler les conseils.</p>
+        <div class="chips" role="group" aria-label="Catégorie">
+          <button class="chip" data-c="all" aria-pressed="true">Toutes</button>
+          <button class="chip" data-c="Technique" aria-pressed="false">Technique</button>
+          <button class="chip" data-c="Motivation" aria-pressed="false">Motivation</button>
+          <button class="chip" data-c="Rythme" aria-pressed="false">Rythme alternance</button>
+        </div>
+        <button class="flash" id="flash" aria-live="polite"></button>
+        <p style="margin-top:12px;display:flex;gap:10px;align-items:center"><button class="btn btn-ghost btn-sm" id="next-q">Question suivante</button><span class="muted" id="q-count"></span></p>
+        <p class="muted" style="margin:6px 0 0;font-size:.9rem">Alumni · semestre 2 : mise en relation avec d'anciens de ta promo.</p>
+      </div>
+    </div>
+    <p class="demo-note">Les offres, entreprises et textes de cette démo sont fictifs. Aucune donnée n'est envoyée : tout reste dans ton navigateur.</p>
+  </div>
+</section>
+
+<!-- ARCHITECTURE -->
+<section id="produit" aria-labelledby="h-prod">
+  <div class="wrap">
+    <span class="eyebrow">Le produit</span>
+    <h2 id="h-prod" class="reveal">Le produit, brique par brique.</h2>
+    <p class="lead reveal">Quatre étapes côté étudiant, un moteur IA et données au centre, des partenaires qui alimentent et financent.</p>
+    <div class="arch reveal">
+      <div class="arch-top">
+        <div class="brick"><h3><img src="assets/icons/radar.png" alt="" width="36" height="36" loading="lazy">Trouver</h3><small>Radar d'offres</small><ul><li>Flux d'offres en direct</li><li>Offres cachées</li><li>Match + alertes</li></ul></div>
+        <div class="brick"><h3><img src="assets/icons/cv.png" alt="" width="36" height="36" loading="lazy">Postuler</h3><small>Studio IA</small><ul><li>CV sur mesure</li><li>Lettre de motivation</li><li>Réponses aux e-mails</li></ul></div>
+        <div class="brick"><h3><img src="assets/icons/calendrier.png" alt="" width="36" height="36" loading="lazy">Suivre</h3><small>Suivi</small><ul><li>Pipeline d'offres</li><li>Synchro boîte mail</li><li>Rappels automatiques</li></ul></div>
+        <div class="brick"><h3><img src="assets/icons/communaute.png" alt="" width="36" height="36" loading="lazy">Préparer</h3><small>Communauté</small><ul><li>Questions probables</li><li>Entretiens passés</li><li>Alumni (S2)</li></ul></div>
+      </div>
+      <div class="engine"><b>Moteur IA et données</b><span>alimente les quatre étapes</span></div>
+      <div class="arch-bot">
+        <div class="partner"><img src="assets/icons/entreprise.png" alt="" width="44" height="44" loading="lazy"><div><b>Entreprises</b><span>Publient leurs offres · reçoivent des profils matchés</span></div></div>
+        <div class="partner src"><img src="assets/icons/donnees.png" alt="" width="44" height="44" loading="lazy"><div><b>Sources</b><span>Job boards, open data · boîte mail de l'étudiant·e</span></div></div>
+        <div class="partner"><img src="assets/icons/ecole.png" alt="" width="44" height="44" loading="lazy"><div><b>Écoles et CFA</b><span>Partagent leurs alumni (S2) · suivent le taux de placement</span></div></div>
+      </div>
+    </div>
+    <div class="legend"><span><i></i>Étapes étudiant</span><span><i class="t"></i>Partenaires (B2B2C)</span></div>
+  </div>
+</section>
+
+<!-- CIBLE -->
+<section id="cible" aria-labelledby="h-cible" style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow">Cibles &amp; personas</span>
+    <h2 id="h-cible" class="reveal">Un utilisateur, une douleur.</h2>
+    <p class="lead reveal">Hypothèses de segmentation, à confirmer par nos entretiens terrain (méthode Mom Test, consentement, traçabilité).</p>
+    <div class="persona-grid">
+      <article class="card persona first reveal"><span class="first-tag">Cible n°1</span>
+        <div class="who"><img src="assets/icons/etudiant.png" alt="" width="56" height="56" loading="lazy"><div><h3>Léa</h3><span class="muted">Epitech Paris · MSC 1 · sans réseau</span></div></div>
+        <dl><dt>Journée type</dt><dd>Soir et week-end : cinq sites, copier-coller de CV, une lettre par offre.</dd><dt>Contournement</dt><dd>Un tableur, des messages LinkedIn.</dd><dt>Limite</dt><dd>Relances oubliées, candidatures génériques, offres cachées invisibles.</dd><dt>Pourquoi d'abord</dt><dd>Accessible dès maintenant, douleur forte, payeur direct, validation rapide.</dd></dl></article>
+      <article class="card persona reveal">
+        <div class="who"><img src="assets/icons/alternance.png" alt="" width="56" height="56" loading="lazy"><div><h3>Karim</h3><span class="muted">Candidat pressé · bac+3 / bac+5</span></div></div>
+        <dl><dt>Journée type</dt><dd>Jongle cours, projets et recherche ; postule à la chaîne.</dd><dt>Contournement</dt><dd>Modèles de CV réutilisés.</dd><dt>Limite</dt><dd>Peu d'adaptation, aucune préparation structurée.</dd></dl></article>
+      <article class="card persona reveal">
+        <div class="who"><img src="assets/icons/idee.png" alt="" width="56" height="56" loading="lazy"><div><h3>Sana</h3><span class="muted">En réorientation vers la tech</span></div></div>
+        <dl><dt>Journée type</dt><dd>Ne sait pas quelles offres lui correspondent vraiment.</dd><dt>Contournement</dt><dd>Se fie à l'intitulé du poste.</dd><dt>Limite</dt><dd>Passe à côté d'offres compatibles avec son profil.</dd></dl></article>
+    </div>
+  </div>
+</section>
+
+<!-- CONCURRENCE -->
+<section id="concurrence" aria-labelledby="h-conc" style="background:var(--paper)">
+  <div class="wrap">
+    <span class="eyebrow">Analyse de l'existant</span>
+    <h2 id="h-conc" class="reveal">Où les alternatives échouent pour nos personas.</h2>
+    <p class="lead reveal">Directes, indirectes et contournements. Notre angle : l'alternance en France, l'école dans la boucle, une communauté d'anciens.</p>
+    <div class="comp-grid">
+      <article class="card comp reveal"><span class="type">Direct · service public</span><h3>La bonne alternance</h3><p>Agrège les offres et propose des candidatures spontanées ; gratuit.</p><p><span class="fail">Échoue :</span> pas de suivi, pas de CV sur mesure, le marché caché profite d'abord à ceux qui ont un réseau.</p><p><span class="stay">On y reste :</span> gratuit et officiel. C'est aussi <em>notre source de données</em>.</p></article>
+      <article class="card comp reveal"><span class="type">Direct · plateformes</span><h3>Walt, JobTeaser, Welcome to the Jungle</h3><p>Offres, contenus carrière, relation école et entreprise.</p><p><span class="fail">Échoue :</span> un onglet de plus, jamais de pipeline unifié.</p><p><span class="stay">On y reste :</span> audience, offres exclusives, accès via l'école.</p></article>
+      <article class="card comp reveal"><span class="type">Indirect · copilotes</span><h3>Rezi, Teal, Huntr</h3><p>CV builder et suivi de candidatures, pensés pour le marché anglophone.</p><p><span class="fail">Échoue :</span> pas d'alternance, pas de calendrier scolaire, pas d'école dans la boucle.</p><p><span class="stay">On y reste :</span> produit abouti, marque connue.</p></article>
+      <article class="card comp reveal"><span class="type">Contournement</span><h3>Tableur + ChatGPT + réseau</h3><p>Gratuit, souple, déjà maîtrisé.</p><p><span class="fail">Échoue :</span> zéro rappel, zéro match, tout est manuel ; le réseau est inégal.</p><p><span class="stay">On y reste :</span> confiance et gratuité.</p></article>
+    </div>
+    <div class="table-wrap reveal" tabindex="0" role="region" aria-label="Tableau comparatif, défilable horizontalement">
+      <table>
+        <caption class="skip" style="position:static;left:auto;background:none;color:inherit;padding:14px 16px;text-align:left;font-weight:700">Comparatif fonctionnel (lecture ALTERNEXT, décembre 2026)</caption>
+        <thead><tr><th scope="col">Critère</th><th class="c us" scope="col">ALTERNEXT</th><th class="c" scope="col">La bonne alternance</th><th class="c" scope="col">Job boards</th><th class="c" scope="col">Rezi / Teal / Huntr</th><th class="c" scope="col">Tableur + IA</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Offres d'alternance en France</th><td class="c us y">✔</td><td class="c y">✔</td><td class="c y">✔</td><td class="c n">✘</td><td class="c n">✘</td></tr>
+          <tr><th scope="row">Offres cachées / spontanées</th><td class="c us y">✔</td><td class="c p">≈</td><td class="c n">✘</td><td class="c n">✘</td><td class="c n">✘</td></tr>
+          <tr><th scope="row">CV + lettre sur mesure par offre</th><td class="c us y">✔</td><td class="c n">✘</td><td class="c n">✘</td><td class="c p">≈ CV</td><td class="c p">≈ manuel</td></tr>
+          <tr><th scope="row">Pipeline, rappels, synchro mail</th><td class="c us y">✔</td><td class="c n">✘</td><td class="c n">✘</td><td class="c y">✔</td><td class="c n">✘</td></tr>
+          <tr><th scope="row">Préparation d'entretien communautaire</th><td class="c us y">✔</td><td class="c n">✘</td><td class="c n">✘</td><td class="c n">✘</td><td class="c n">✘</td></tr>
+          <tr><th scope="row">Calendrier scolaire, école dans la boucle</th><td class="c us y">✔</td><td class="c n">✘</td><td class="c n">✘</td><td class="c n">✘</td><td class="c n">✘</td></tr>
+          <tr><th scope="row">Gratuit</th><td class="c us p">Freemium visé</td><td class="c y">✔</td><td class="c y">✔</td><td class="c n">✘</td><td class="c y">✔</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="muted reveal" style="margin-top:14px;font-size:.92rem">ALTERNEXT ne gagne pas sur le prix : il gagne sur l'intégration des quatre étapes pour un public précis. Détails et sources : <a href="https://github.com/tinnd1506/Alternext/blob/main/docs/ideation/analyse-existant-concurrents.md" rel="noopener">analyse complète</a>. Marché prouvé : Rezi ≈ 229 k$ de revenu mensuel récurrent public (TrustMRR).</p>
+  </div>
+</section>
+
+<!-- MODELE + EQUIPE -->
+<section id="modele" aria-labelledby="h-mod">
+  <div class="wrap">
+    <span class="eyebrow">Modèle &amp; équipe</span>
+    <h2 id="h-mod" class="reveal">Un modèle clair, une équipe à bâtir.</h2>
+    <div class="model-grid">
+      <article class="card model-card reveal"><img src="assets/icons/etudiant.png" alt="" width="52" height="52" loading="lazy"><h3>Étudiant·e</h3><div class="big">Abonnement mensuel</div><p class="muted">Seul·e utilisateur·rice au quotidien. Freemium pour entrer, abonnement pour la suite.</p></article>
+      <article class="card model-card t reveal"><img src="assets/icons/ecole.png" alt="" width="52" height="52" loading="lazy"><h3>École et CFA</h3><div class="big">Licence au placement</div><p class="muted">Dès S2 : liée au taux de placement, suivi en direct.</p></article>
+      <article class="card model-card t reveal"><img src="assets/icons/entreprise.png" alt="" width="52" height="52" loading="lazy"><h3>Entreprise</h3><div class="big">Moins de tri</div><p class="muted">Dès S2 : candidats pré-qualifiés.</p></article>
+    </div>
+    <div class="timeline">
+      <div class="tl now reveal"><span class="s">S1</span><h3>MVP</h3><p>Radar + Studio IA, première promo pilote.</p></div>
+      <div class="tl reveal"><span class="s">S2</span><h3>Pilote</h3><p>Écoles et CFA partenaires, premiers alumni, synchro mail.</p></div>
+      <div class="tl reveal"><span class="s">S3</span><h3>Échelle</h3><p>Toute la France, modèle B2B2C.</p></div>
+      <div class="tl reveal"><span class="s">S4</span><h3>Extension</h3><p>Stages et premiers emplois : mêmes quatre piliers.</p></div>
+    </div>
+    <h3 style="margin-top:48px" class="reveal">Sept rôles, deux ans de travail</h3>
+    <div class="roles reveal">
+      <div class="role">Product<small>Vision, backlog, terrain</small></div>
+      <div class="role">IA / LLM<small>Scoring, génération, éval</small></div>
+      <div class="role">Back-end<small>API, collecte, intégrations</small></div>
+      <div class="role">Front / Mobile<small>Web app puis mobile</small></div>
+      <div class="role">Data<small>Pipeline, analytics, dashboards</small></div>
+      <div class="role">UX / UI<small>Recherche, design system</small></div>
+      <div class="role">Growth / Partenariats<small>Acquisition, écoles, pricing</small></div>
+    </div>
+    <p class="muted" style="margin-top:14px">Lots détaillés par semestre et par rôle : <a href="https://github.com/tinnd1506/Alternext/blob/main/docs/ideation/charge-de-travail.md" rel="noopener">charge de travail</a>.</p>
+  </div>
+</section>
+
+<!-- FAISABILITE -->
+<section id="faisabilite" aria-labelledby="h-fais" style="background:var(--paper)">
+  <div class="wrap">
+    <span class="eyebrow">Faisabilité</span>
+    <h2 id="h-fais" class="reveal">Faisable, et déjà en partie démontré.</h2>
+    <p class="lead reveal">Des briques standard, des données officielles, des risques identifiés avec leurs parades. Ce site et sa démo en sont la première preuve.</p>
+    <div class="feas-grid">
+      <article class="card feas reveal"><h3><img src="assets/icons/radar.png" alt="" width="40" height="40" loading="lazy">Radar d'offres</h3><span class="level hi">Maturité élevée</span><p>API officielle La bonne alternance (gratuite sur demande d'accès), nettoyage et dédoublonnage, scoring IA, alertes ciblées.</p></article>
+      <article class="card feas reveal"><h3><img src="assets/icons/cv.png" alt="" width="40" height="40" loading="lazy">Studio IA</h3><span class="level hi">Maturité élevée</span><p>LLM via API, profil structuré et offre en entrée ; qualité mesurée par grille et relecture humaine.</p></article>
+      <article class="card feas reveal"><h3><img src="assets/icons/calendrier.png" alt="" width="40" height="40" loading="lazy">Suivi</h3><span class="level mid">Maturité moyenne</span><p>Synchro mail par OAuth : certains accès exigent une vérification de sécurité. Plan B : transfert d'e-mails.</p></article>
+      <article class="card feas reveal"><h3><img src="assets/icons/communaute.png" alt="" width="40" height="40" loading="lazy">Communauté</h3><span class="level mid">Maturité moyenne</span><p>Le défi n'est pas technique mais la masse critique : on démarre par la promo Epitech Paris.</p></article>
+    </div>
+    <div class="table-wrap risk reveal" tabindex="0" role="region" aria-label="Registre des risques">
+      <table>
+        <thead><tr><th scope="col">Risque</th><th scope="col">Parade</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">L'étudiant ne paie pas (hypothèse n°1)</th><td>Test de prix dès S1, freemium, essai à l'entretien décroché.</td></tr>
+          <tr><th scope="row">CV et lettres trop génériques</th><td>Grille d'évaluation, jeux de tests, boucle de retour utilisateur.</td></tr>
+          <tr><th scope="row">Offres périmées ou frauduleuses</th><td>API officielles, signalement, fraîcheur affichée.</td></tr>
+          <tr><th scope="row">RGPD et règlement IA</th><td>Consentement, hébergement UE, aucun CV partagé sans accord ; le tri côté recruteur relève des usages à haut risque, audit avant S2.</td></tr>
+          <tr><th scope="row">Saisonnalité des offres</th><td>Extension stages et premiers emplois (S4).</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="muted" style="margin-top:14px">Dossier complet : <a href="https://github.com/tinnd1506/Alternext/blob/main/docs/ideation/faisabilite.md" rel="noopener">faisabilité</a>.</p>
+  </div>
+</section>
+
+<!-- RENDUS -->
+<section id="rendus" aria-labelledby="h-rend">
+  <div class="wrap">
+    <span class="eyebrow">Rendus ESP Idéation</span>
+    <h2 id="h-rend" class="reveal">Tout est là, ligne par ligne.</h2>
+    <p class="lead reveal">Les livrables attendus sur GitHub, et ceux déposés sur la plateforme innovation.</p>
+    <div class="words reveal">
+      <small style="margin:0 0 8px;font-weight:700;letter-spacing:.1em;text-transform:uppercase">Le 50 mots</small>
+      <blockquote>ALTERNEXT est le copilote IA des étudiants en recherche d'alternance. Il rassemble offres publiées et cachées dans un seul fil, rédige CV et lettres sur mesure, suit chaque candidature avec des rappels, puis prépare l'entretien grâce à la communauté et aux alumni. Premier terrain : la promo Epitech Paris.</blockquote>
+      <small>49 mots · <a href="https://github.com/tinnd1506/Alternext/blob/main/docs/ideation/50-mots.md" rel="noopener">docs/ideation/50-mots.md</a></small>
+    </div>
+    <div class="deliv">
+      <a class="dl reveal" href="https://github.com/tinnd1506/Alternext/blob/main/docs/ideation/50-mots.md" rel="noopener"><span class="ck">✓</span><div><b>Le 50 mots</b><span>Résumé de l'idée, sur GitHub.</span></div></a>
+      <a class="dl reveal" href="https://github.com/tinnd1506/Alternext/blob/main/docs/ideation/analyse-existant-concurrents.md" rel="noopener"><span class="ck">✓</span><div><b>Analyse de l'existant et des concurrents</b><span>Quatre cercles, matrice, sources.</span></div></a>
+      <a class="dl reveal" href="https://tinnd1506.github.io/Alternext/" rel="noopener"><span class="ck">✓</span><div><b>Site vitrine</b><span>Cette page, déployée sur GitHub Pages.</span></div></a>
+      <a class="dl reveal" href="assets/deck/ALTERNEXT_Pitch_v3_FR_5slides.pdf"><span class="ck">✓</span><div><b>Présentation (5 slides)</b><span>PDF et PowerPoint dans le dépôt.</span></div></a>
+      <a class="dl reveal" href="https://github.com/tinnd1506/Alternext/tree/main/docs/affiche" rel="noopener"><span class="ck">✓</span><div><b>Affiche</b><span>Rendue sur GitHub (docs/affiche).</span></div></a>
+      <a class="dl reveal" href="https://github.com/tinnd1506/Alternext/blob/main/docs/ideation/framing.md" rel="noopener"><span class="ck">✓</span><div><b>Framing dossier</b><span>docs/ideation/framing.md · à déposer sur innovation.epitech.eu.</span></div></a>
+      <a class="dl reveal" href="https://innovation.epitech.eu" rel="noopener"><span class="ck todo">▶</span><div><b>Teaser (≈ 2 min)</b><span>Déposé sur la plateforme innovation.</span></div></a>
+      <a class="dl reveal" href="https://github.com/tinnd1506/Alternext/blob/main/docs/ideation/charge-de-travail.md" rel="noopener"><span class="ck">✓</span><div><b>Charge de travail : 7 membres, 2 ans</b><span>Lots par rôle et par semestre.</span></div></a>
+    </div>
+
+    <div class="media-grid">
+      <figure class="poster-frame reveal" id="poster" style="margin:0">
+        <img src="assets/img/affiche.webp" alt="Affiche du projet ALTERNEXT : l'alternance, enfin simple" width="800" height="1131" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'placeholder',innerHTML:'<b>Affiche</b><span>Dépose ton fichier dans assets/img/affiche.webp</span>'}))">
+      </figure>
+      <div class="video-frame reveal" id="teaser">
+        <video controls preload="none" poster="assets/img/hero-alternext.webp" width="1280" height="720" aria-label="Teaser ALTERNEXT d'environ deux minutes">
+          <source src="assets/video/teaser.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" aria-labelledby="h-faq" style="padding-top:0">
+  <div class="wrap">
+    <div style="text-align:center"><span class="eyebrow">Questions fréquentes</span><h2 id="h-faq">Les questions qu'on nous pose.</h2></div>
+    <div class="faq">
+      <details><summary>Qu'est-ce qu'ALTERNEXT ?</summary><p>Un copilote IA pour les étudiants en recherche d'alternance. Il couvre quatre étapes : Trouver les offres, Postuler avec un CV et une lettre sur mesure, Suivre les candidatures et Préparer l'entretien.</p></details>
+      <details><summary>ALTERNEXT remplace-t-il La bonne alternance ou les job boards ?</summary><p>Non. Il s'appuie sur les sources officielles, comme l'API La bonne alternance, et ajoute ce qui manque autour : un fil unique, des candidatures sur mesure, un suivi avec rappels et une préparation d'entretien communautaire.</p></details>
+      <details><summary>Qui paie ALTERNEXT ?</summary><p>L'étudiant s'abonne mensuellement. À partir du semestre 2, les écoles et CFA financent une licence liée au taux de placement, et les entreprises reçoivent des candidats pré-qualifiés.</p></details>
+      <details><summary>Mes données et mon CV sont-ils protégés ?</summary><p>Le produit est conçu pour le RGPD : consentement explicite, minimisation, hébergement dans l'Union européenne, et aucun CV partagé avec une école ou une entreprise sans ton accord.</p></details>
+      <details><summary>Que se passe-t-il si le terrain contredit l'idée ?</summary><p>On pivote. Chaque hypothèse est testée par des entretiens datés et tracés. Si le projet n'est pas retenu, l'équipe rejoint le Mercato pour s'investir dans un autre projet.</p></details>
+      <details><summary>Quand ALTERNEXT sera-t-il disponible ?</summary><p>Le projet est en phase d'idéation à Epitech Paris. Le MVP est visé au premier semestre, pour une première promo pilote, dès septembre 2027.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="rejoindre" style="padding-top:0" aria-labelledby="h-join">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <span class="eyebrow light">On recrute 7+ talents</span>
+        <h2 id="h-join">L'alternance, enfin <em>simple.</em></h2>
+        <p>Produit, IA, back-end, front/mobile, data, UX/UI, growth : rejoins l'aventure ALTERNEXT.</p>
+        <p style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-amber" href="https://innovation.epitech.eu" rel="noopener">Rejoindre sur innovation</a><a class="btn btn-ghost" style="color:#fff;border-color:#fff" href="https://github.com/tinnd1506/Alternext" rel="noopener">Voir le dépôt</a></p>
+      </div>
+      <picture><source srcset="assets/img/mascotte-diplome.webp" type="image/webp"><img src="assets/img/mascotte-diplome.png" width="1440" height="1280" alt="La mascotte ALTERNEXT fête son diplôme au milieu des confettis" loading="lazy"></picture>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><b class="logo" style="font-size:1.2rem">ALTERNEXT<i></i></b><p style="margin:6px 0 0">Projet de fin d'études · Epitech Paris · T7 · MSC 1 · ESP Idéation 2026</p></div>
+    <ul aria-label="Liens du pied de page">
+      <li><a href="#probleme">Problème</a></li><li><a href="#demo">Démo</a></li><li><a href="#concurrence">Concurrence</a></li><li><a href="#rendus">Rendus</a></li><li><a href="https://github.com/tinnd1506/Alternext" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
