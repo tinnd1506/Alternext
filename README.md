@@ -11,8 +11,8 @@ Projet ESP Idéation · Epitech Paris · T7 · MSC 1. Site vitrine (GitHub Pages
 | Analyse de l'existant et des concurrents | [`docs/ideation/analyse-existant-concurrents.md`](docs/ideation/analyse-existant-concurrents.md) | ✅ |
 | Présentation | [`docs/ideation/presentation.md`](docs/ideation/presentation.md), `assets/deck/*.pdf` et `*.pptx` | ✅ |
 | Affiche (GitHub) | [`docs/affiche/affiche.pdf`](docs/affiche/affiche.pdf) + [`assets/img/affiche.webp`](assets/img/affiche.webp) | ✅ |
-| Framing dossier (à rendre sur innovation) | [`docs/ideation/framing.md`](docs/ideation/framing.md) | ⏳ |
-| Teaser ≈ 2 min (à rendre sur innovation) | `assets/video/teaser.mp4` | ✅ déposé sur innovation et intégré au site |
+| Framing dossier (à rendre sur innovation) | [`docs/ideation/framing.md`](docs/ideation/framing.md) | ✅ |
+| Teaser ≈ 2 min (à rendre sur innovation) | `assets/video/teaser.mp4` | ✅ |
 | Charge de travail 7 membres / 2 ans | [`docs/ideation/charge-de-travail.md`](docs/ideation/charge-de-travail.md) | ✅ |
 | Faisabilité | [`docs/ideation/faisabilite.md`](docs/ideation/faisabilite.md) | ✅ |
 | Protocole terrain (Mom Test) | [`docs/ideation/terrain.md`](docs/ideation/terrain.md) | ✅ |
